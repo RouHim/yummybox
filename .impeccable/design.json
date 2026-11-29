@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T07:49:41+01:00",
+  "title": "Design System: YummyBox",
+  "extensions": {
+    "colorMeta": {
+      "burnt-sienna": { "role": "primary", "displayName": "Burnt Sienna", "canonical": "#7c2d12", "tonalRamp": ["#2a0100", "#501400", "#792b11", "#9d4b31", "#c06c52", "#e19077", "#fdb7a2", "#ffe9e2"] },
+      "burnt-sienna-hover": { "role": "primary", "displayName": "Deep Sienna", "canonical": "#9a3b1c", "tonalRamp": ["#2a0100", "#501400", "#822610", "#a5482d", "#c9694e", "#e88e73", "#feb69f", "#ffe9e2"] },
+      "burnt-sienna-soft": { "role": "primary", "displayName": "Sienna Wash", "canonical": "#fdebe0", "tonalRamp": ["#2a0100", "#501400", "#792b11", "#9d4b31", "#c06c52", "#e19077", "#fdb7a2", "#ffe9e2"] },
+      "apricot-sienna": { "role": "primary", "displayName": "Apricot Sienna", "canonical": "#d97757", "tonalRamp": ["#2a0100", "#501400", "#7e2500", "#a24626", "#c66849", "#e78d6f", "#fcb8a1", "#ffe9e2"] },
+      "apricot-sienna-hover": { "role": "primary", "displayName": "Light Apricot", "canonical": "#e08a6a", "tonalRamp": ["#2a0100", "#501400", "#7e2500", "#a24626", "#c66849", "#e78d6f", "#fcb8a1", "#ffe9e2"] },
+      "apricot-sienna-soft": { "role": "primary", "displayName": "Apricot Wash", "canonical": "#3a1f15", "tonalRamp": ["#1a0d09", "#32251d", "#4d3d33", "#6a584c", "#887466", "#a79081", "#c7b0a0", "#e8d8cb"] },
+      "warm-paper": { "role": "neutral", "displayName": "Warm Paper", "canonical": "#faf7f2", "tonalRamp": ["#13110f", "#2d2b28", "#4a4743", "#686661", "#888681", "#aaa7a3", "#cccac6", "#f0eeeb"] },
+      "cocoa-paper": { "role": "neutral", "displayName": "Cocoa Paper", "canonical": "#1c1714", "tonalRamp": ["#15110e", "#2f2a27", "#4c4643", "#6b6561", "#8b8581", "#aca6a3", "#cfc9c6", "#f2edeb"] },
+      "surface": { "role": "neutral", "displayName": "Clean Surface", "canonical": "#ffffff", "tonalRamp": ["#121212", "#2b2b2b", "#484848", "#666666", "#868686", "#a8a8a8", "#cacaca", "#eeeeee"] },
+      "surface-dark": { "role": "neutral", "displayName": "Cocoa Surface", "canonical": "#2a201b", "tonalRamp": ["#17100c", "#332924", "#504540", "#6f635d", "#90837d", "#b1a59f", "#d3c8c3", "#f5ece8"] },
+      "surface-raised": { "role": "neutral", "displayName": "Raw Linen", "canonical": "#f3efe6", "tonalRamp": ["#14110c", "#2e2b25", "#4b4740", "#69665e", "#89867e", "#aba7a0", "#cdcac3", "#f1eee8"] },
+      "surface-raised-dark": { "role": "neutral", "displayName": "Linen in Shadow", "canonical": "#362a23", "tonalRamp": ["#180f0a", "#342922", "#51453d", "#71635b", "#91837b", "#b2a59d", "#d4c8c1", "#f7ece6"] },
+      "ink": { "role": "neutral", "displayName": "Pressed Charcoal", "canonical": "#1c1917", "tonalRamp": ["#13110f", "#2e2b29", "#4a4745", "#696563", "#898583", "#aaa7a4", "#cdcac7", "#f1eeec"] },
+      "ink-dark": { "role": "neutral", "displayName": "Warm Chalk", "canonical": "#f5efe6", "tonalRamp": ["#14110c", "#2f2b24", "#4c4740", "#6a655e", "#8b857d", "#aca79f", "#cecac3", "#f2eee8"] },
+      "ink-secondary": { "role": "neutral", "displayName": "Stone Grey", "canonical": "#57534e", "tonalRamp": ["#14110e", "#2e2b27", "#4b4742", "#696560", "#8a8580", "#aba7a2", "#cecac5", "#f1eeea"] },
+      "ink-secondary-dark": { "role": "neutral", "displayName": "Mushroom Linen", "canonical": "#b8ab9a", "tonalRamp": ["#181006", "#332a1d", "#514637", "#706454", "#908474", "#b1a696", "#d3c9bb", "#f6ede2"] },
+      "ink-muted": { "role": "neutral", "displayName": "Driftwood", "canonical": "#756d62", "tonalRamp": ["#16110a", "#312a21", "#4e463c", "#6d655a", "#8d857a", "#aea69c", "#d0c9c0", "#f3eee6"] },
+      "ink-muted-dark": { "role": "neutral", "displayName": "Smoked Oat", "canonical": "#9a8f80", "tonalRamp": ["#171007", "#322a1e", "#504639", "#6f6456", "#8f8476", "#b0a698", "#d2c9bc", "#f5ede3"] },
+      "line": { "role": "neutral", "displayName": "Sand Line", "canonical": "#e7e2d8", "tonalRamp": ["#14110c", "#2e2b24", "#4b473f", "#6a665d", "#8a867d", "#aba79f", "#cecac2", "#f1eee8"] },
+      "line-dark": { "role": "neutral", "displayName": "Peat Line", "canonical": "#3a2e26", "tonalRamp": ["#180f0a", "#342922", "#51453c", "#71635a", "#91837a", "#b2a59c", "#d4c8c0", "#f6ece6"] },
+      "line-strong": { "role": "neutral", "displayName": "Dune Edge", "canonical": "#d6cfc1", "tonalRamp": ["#151109", "#302b21", "#4d473b", "#6c6559", "#8c8579", "#ada79b", "#cfcabf", "#f2eee5"] },
+      "line-strong-dark": { "role": "neutral", "displayName": "Umber Edge", "canonical": "#4d3f34", "tonalRamp": ["#190f08", "#35291f", "#53453a", "#726357", "#928377", "#b4a599", "#d5c8bd", "#f7ece3"] },
+      "success": { "role": "success", "displayName": "Garden Green", "canonical": "#15803d", "tonalRamp": ["#001804", "#003613", "#095727", "#097b38", "#3f9c59", "#6abe7d", "#96dfa5", "#c8ffd2"] },
+      "success-dark": { "role": "success", "displayName": "Sprout Green", "canonical": "#4ade80", "tonalRamp": ["#001805", "#003615", "#06572a", "#047b3c", "#1aa053", "#42c471", "#7ce59b", "#c7ffd4"] },
+      "error": { "role": "error", "displayName": "Chili Red", "canonical": "#b91c1c", "tonalRamp": ["#2d0000", "#590002", "#8c0006", "#bb1e1e", "#e04c43", "#fd7a6d", "#feb5ac", "#ffe9e6"] },
+      "error-dark": { "role": "error", "displayName": "Coral Alert", "canonical": "#f87171", "tonalRamp": ["#2d0002", "#58000c", "#8b001a", "#b12f37", "#d65658", "#f87d7c", "#feb5b1", "#fee9e7"] },
+      "glass-cream": { "role": "neutral", "displayName": "Misted Paper", "canonical": "rgba(255, 250, 244, 0.82)", "tonalRamp": ["#14110e", "#2e2b27", "#4b4742", "#6a6560", "#8a8580", "#aba7a2", "#cecac5", "#f1eeea"] },
+      "glass-cocoa": { "role": "neutral", "displayName": "Misted Cocoa", "canonical": "rgba(42, 32, 27, 0.55)", "tonalRamp": ["#17100c", "#332924", "#504540", "#6f635d", "#90837d", "#b1a59f", "#d3c8c3", "#f5ece8"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The cooking view's dish name only." },
+      "headline": { "displayName": "Headline", "purpose": "Page hero titles and the planner's selected-week header." },
+      "title": { "displayName": "Title", "purpose": "Dialog, settings-card, and section headings." },
+      "subtitle": { "displayName": "Subtitle", "purpose": "Meal and plan card names." },
+      "body": { "displayName": "Body", "purpose": "Form text, instructions, dialog copy." },
+      "label": { "displayName": "Label", "purpose": "Field labels, navigation, buttons." },
+      "caption": { "displayName": "Caption", "purpose": "Chips, calendar weekdays, card meta, footer." }
+    },
+    "shadows": [
+      { "name": "resting-card", "value": "0 1px 2px rgb(60 40 25 / 0.04)", "purpose": "Meal cards, form cards, image tiles at rest." },
+      { "name": "hover-card", "value": "0 4px 12px rgb(60 40 25 / 0.08)", "purpose": "Cards on hover, together with a 2px lift." },
+      { "name": "floating-panel", "value": "0 8px 24px rgb(60 40 25 / 0.10)", "purpose": "Dialogs, dropdowns, picker panels." },
+      { "name": "primary-glow", "value": "0 4px 14px rgb(124 45 18 / 0.14)", "purpose": "The spontaneous generate CTA; black-based in dark." },
+      { "name": "glass-inset", "value": "0 1px 0 rgba(255, 250, 244, 0.9) inset", "purpose": "Top highlight on light glass panels." }
+    ],
+    "motion": [
+      { "name": "enter", "value": "250ms ease-out", "purpose": "Route panels and dialogs entering." },
+      { "name": "exit", "value": "200ms ease-in", "purpose": "Dismissals and list items leaving." },
+      { "name": "morph", "value": "200ms ease", "purpose": "Hover and state morphs (background, border, lift)." },
+      { "name": "focus-scale", "value": "scale(1.02)", "purpose": "Focused buttons; press uses scale(0.97)." },
+      { "name": "reduced-motion", "value": "0.01ms !important", "purpose": "Global near-zero animation and transition duration." }
+    ],
+    "breakpoints": [
+      { "name": "narrow-nav", "value": "399px" },
+      { "name": "tile-stack", "value": "639px" },
+      { "name": "mobile", "value": "767px" },
+      { "name": "tablet", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single sienna action; used for Add, Save, Generate.",
+      "html": "<button class='ds-btn ds-btn--primary'>Add meal</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;font-family:var(--font-sans,system-ui,sans-serif);font-size:.875rem;font-weight:500;line-height:1.3;color:var(--color-text,#1c1917);background:transparent;border:1px solid transparent;border-radius:var(--radius-md,10px);cursor:pointer;transition:transform 200ms ease,background 150ms ease,border-color 150ms ease}.ds-btn--primary{background:var(--color-primary,#7c2d12);color:var(--color-on-primary,#faf7f2);border-color:var(--color-primary,#7c2d12)}.ds-btn--primary:hover{background:var(--color-primary-hover,#9a3b1c)}.ds-btn:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px;transform:scale(1.02)}.ds-btn:active{transform:scale(.97)}.ds-btn:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary actions with a strong hairline; destructive hover uses the error wash.",
+      "html": "<button class='ds-btn-ghost'>Cancel</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;font-family:var(--font-sans,system-ui,sans-serif);font-size:.875rem;font-weight:500;line-height:1.3;color:var(--color-text,#1c1917);background:transparent;border:1px solid var(--color-border-strong,#d6cfc1);border-radius:var(--radius-md,10px);cursor:pointer;transition:background 150ms ease,transform 200ms ease}.ds-btn-ghost:hover{background:var(--color-surface-2,#f3efe6)}.ds-btn-ghost:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px;transform:scale(1.02)}.ds-btn-ghost:active{transform:scale(.97)}"
+    },
+    {
+      "name": "App Bar",
+      "kind": "nav",
+      "refersTo": "app-bar",
+      "description": "Sticky glass chrome: soup mark, icon-and-label nav pills, settings/theme/language cluster.",
+      "html": "<header class='ds-appbar'><a class='ds-brand' href='#'><svg viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z'/><path d='M7 21h10'/><path d='M19.5 12 22 6'/><path d='M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62'/><path d='M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62'/><path d='M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62'/></svg></a><nav class='ds-nav'><a class='ds-nav__link' href='#'>Sparkles Spontaneous cooking</a><a class='ds-nav__link ds-nav__link--active' href='#'>Meals</a><a class='ds-nav__link' href='#'>Planner</a></nav><div class='ds-actions'><button class='ds-icon' aria-label='Settings'><svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='3'/><path d='M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z'/></svg></button></div></header>",
+      "css": ".ds-appbar{display:flex;align-items:center;gap:12px;height:64px;padding:8px 12px;border-radius:var(--radius-lg,16px);background:var(--glass-bg,rgba(255,250,244,.82));border:1px solid var(--glass-border,rgba(255,250,244,.6));box-shadow:0 4px 12px rgba(60,40,25,.08);backdrop-filter:blur(16px) saturate(160%);font-family:var(--font-sans,system-ui,sans-serif)}.ds-brand{display:inline-flex;color:var(--color-text,#1c1917);margin-right:auto;text-decoration:none}.ds-nav{display:inline-flex;align-items:center;gap:8px}.ds-nav__link{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;font-size:.875rem;font-weight:500;color:var(--color-text-secondary,#57534e);border-radius:9999px;text-decoration:none}.ds-nav__link:hover{color:var(--color-primary,#7c2d12);background:var(--glass-scrim,rgba(28,25,23,.08))}.ds-nav__link--active{color:var(--color-primary,#7c2d12);background:var(--color-primary-soft,#fdebe0);font-weight:600}.ds-actions{display:inline-flex;padding:2px;border-radius:16px;background:var(--glass-scrim,rgba(28,25,23,.08))}.ds-icon{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:0;border-radius:9999px;background:transparent;color:var(--color-text-secondary,#57534e);cursor:pointer}.ds-icon:hover{color:var(--color-primary,#7c2d12);background:var(--glass-bg-strong,rgba(255,250,244,.92))}"
+    },
+    {
+      "name": "Page Hero",
+      "kind": "custom",
+      "description": "Glass header on every route: serif title plus one-line subtitle.",
+      "html": "<header class='ds-hero'><h1>Meal Planner</h1><p>Plan your meals for the week</p></header>",
+      "css": ".ds-hero{display:flex;flex-direction:column;gap:12px;padding:16px 20px;border-radius:var(--radius-lg,16px);background:var(--glass-bg,rgba(255,250,244,.82));border:1px solid var(--glass-border,rgba(255,250,244,.6));box-shadow:0 1px 0 rgba(255,250,244,.9) inset,0 4px 12px rgba(60,40,25,.08);backdrop-filter:blur(16px) saturate(160%)}.ds-hero h1{margin:0;font-family:var(--font-display,Spectral,Georgia,serif);font-size:1.75rem;font-weight:600;line-height:1.15;color:var(--color-text,#1c1917)}.ds-hero p{margin:0;max-width:65ch;font-family:var(--font-sans,system-ui,sans-serif);font-size:.875rem;line-height:1.55;color:var(--color-text-secondary,#57534e)}"
+    },
+    {
+      "name": "Meal Card",
+      "kind": "card",
+      "description": "Equal-height recipe card with clipped 16:9 media, three-line title, chip/date footer, and hover actions.",
+      "html": "<article class='ds-meal'><div class='ds-meal__media'><svg viewBox='0 0 24 24' width='48' height='48' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/><path d='M7 2v20'/><path d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'/></svg><div class='ds-meal__overlay'><button aria-label='Edit'><svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2'><path d='M13 21h8'/><path d='M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'/></svg></button></div></div><div class='ds-meal__body'><h2 title='Cremiger Süßkartoffeleintopf mit Zucchini, Spinat und gerösteten Mandelblättchen'>Cremiger Süßkartoffeleintopf mit Zucchini, Spinat und gerösteten Mandelblättchen</h2><p class='ds-meal__preview'>1 Esslöffel Mehl*, 1 Esslöffel Öl*, 1 Stück Karotte, 1 Stück Süßkartoffel, 1 Stück…</p><div class='ds-meal__meta'><span class='ds-meal__chip'>19 ingredients</span><span class='ds-meal__date'>Last planned Nov 28</span></div></div><a class='ds-meal__cover' href='#' aria-label='Cook Cremiger Süßkartoffeleintopf'></a></article>",
+      "css": ".ds-meal{position:relative;display:flex;flex-direction:column;overflow:hidden;height:100%;background:var(--color-surface,#fff);border:1px solid var(--color-border,#e7e2d8);border-radius:var(--radius-lg,16px);box-shadow:0 1px 2px rgba(60,40,25,.04);transition:transform 200ms ease,box-shadow 200ms ease;font-family:var(--font-sans,system-ui,sans-serif)}.ds-meal:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(60,40,25,.08)}.ds-meal__media{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;overflow:hidden;background:var(--color-primary-soft,#fdebe0);color:var(--color-primary,#7c2d12);opacity:.9}.ds-meal__overlay{position:absolute;top:8px;right:8px;display:flex;gap:4px;padding:4px;border-radius:9999px;background:var(--glass-bg-strong,rgba(255,250,244,.92));border:1px solid var(--glass-border,rgba(255,250,244,.6));opacity:0;pointer-events:none;transition:opacity 150ms ease}.ds-meal:hover .ds-meal__overlay,.ds-meal:focus-within .ds-meal__overlay{opacity:1;pointer-events:auto}.ds-meal__overlay button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;border-radius:9999px;background:transparent;color:var(--color-text,#1c1917);cursor:pointer}.ds-meal__overlay button:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}.ds-meal__body{display:flex;flex-direction:column;gap:8px;flex-grow:1;padding:16px}.ds-meal h2{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;font-family:var(--font-display,Spectral,Georgia,serif);font-size:1.125rem;font-weight:600;line-height:1.5;color:var(--color-text,#1c1917);overflow-wrap:break-word}.ds-meal__preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0;font-size:.875rem;line-height:1.5;color:var(--color-text-secondary,#57534e)}.ds-meal__meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;font-size:.75rem;color:var(--color-text-muted,#756d62)}.ds-meal__chip{display:inline-flex;padding:2px 8px;font-weight:500;color:var(--color-primary,#7c2d12);background:var(--color-primary-soft,#fdebe0);border-radius:9999px;white-space:nowrap}.ds-meal__date{text-align:right}.ds-meal__cover{position:absolute;inset:0;border-radius:inherit}.ds-meal__cover:focus-visible{outline:3px solid var(--color-primary,#7c2d12);outline-offset:-3px}"
+    },
+    {
+      "name": "State Chip",
+      "kind": "chip",
+      "description": "Small provenance/readiness pill with an optional dot; never interactive.",
+      "html": "<span class='ds-chip ds-chip--ok'><span class='ds-chip__dot'></span>Ready</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:4px;padding:0 8px;border:1px solid transparent;border-radius:9999px;font-family:var(--font-sans,system-ui,sans-serif);font-size:.75rem;font-weight:500;line-height:1.7;white-space:nowrap}.ds-chip--ok{background:var(--color-success-bg,#f1f6ee);border-color:var(--color-success,#15803d);color:var(--color-text,#1c1917)}.ds-chip__dot{width:.4rem;height:.4rem;border-radius:9999px;background:var(--color-success,#15803d)}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard field with a 10px radius, hairline border, and a sienna focus ring.",
+      "html": "<label class='ds-field'><span class='ds-field__label'>Name</span><input class='ds-field__input' value='Cremiger Süßkartoffeleintopf mit Zucchini'/></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:8px;font-family:var(--font-sans,system-ui,sans-serif)}.ds-field__label{font-size:.875rem;font-weight:500;line-height:1.5;color:var(--color-text-secondary,#57534e)}.ds-field__input{width:100%;padding:12px;font:inherit;font-size:1rem;line-height:1.5;color:var(--color-text,#1c1917);background:var(--color-surface,#fff);border:1px solid var(--color-border,#e7e2d8);border-radius:var(--radius-md,10px);transition:border-color 150ms ease}.ds-field__input:focus{outline:3px solid var(--color-primary-soft,#fdebe0);border-color:var(--color-primary,#7c2d12)}.ds-field__input:focus-visible{outline:3px solid var(--color-primary,#7c2d12);outline-offset:2px}"
+    },
+    {
+      "name": "Planner Week Cell",
+      "kind": "custom",
+      "refersTo": "week-cell-active",
+      "description": "Seven day circles in a selected-week row; today is filled, a plan adds a sienna badge dot.",
+      "html": "<button class='ds-week' aria-label='Week 48: Nov 23 to Nov 29'><span class='ds-day'>23</span><span class='ds-day'>24</span><span class='ds-day'>25</span><span class='ds-day'>26</span><span class='ds-day'>27</span><span class='ds-day ds-day--today'>28</span><span class='ds-day'>29</span><span class='ds-week__badge'></span></button>",
+      "css": ".ds-week{position:relative;display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;gap:2px;width:100%;padding:8px 4px;background:var(--color-primary-soft,#fdebe0);border:1px solid var(--color-primary,#7c2d12);border-radius:var(--radius-md,10px);font-family:var(--font-sans,system-ui,sans-serif);cursor:pointer}.ds-day{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9999px;font-size:.75rem;font-weight:500;color:var(--color-text,#1c1917)}.ds-day--today{background:var(--color-primary,#7c2d12);color:var(--color-on-primary,#faf7f2);font-weight:700}.ds-week__badge{position:absolute;top:4px;right:6px;width:7px;height:7px;border-radius:9999px;background:var(--color-primary-hover,#9a3b1c)}.ds-week:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}"
+    },
+    {
+      "name": "Ingredient Summary Card",
+      "kind": "card",
+      "description": "Merged ingredient row with quantity and a circular Bring! send control.",
+      "html": "<div class='ds-summary'><div class='ds-summary__main'><span class='ds-summary__name'>Gewürzmischung</span><span class='ds-summary__qty'>4 g</span></div><button class='ds-summary__send' aria-label='Send to Bring!'><svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z'/><path d='M3 6h18'/><path d='M16 10a4 4 0 0 1-8 0'/></svg></button></div>",
+      "css": ".ds-summary{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--color-surface,#fff);border:1px solid var(--color-border,#e7e2d8);border-radius:var(--radius-md,10px);font-family:var(--font-sans,system-ui,sans-serif)}.ds-summary__main{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px}.ds-summary__name{font-size:.875rem;font-weight:500;color:var(--color-text,#1c1917)}.ds-summary__qty{font-size:.875rem;font-weight:600;color:var(--color-primary,#7c2d12)}.ds-summary__send{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:1px solid var(--glass-border,rgba(255,250,244,.6));border-radius:9999px;background:var(--glass-bg,rgba(255,250,244,.82));color:var(--color-text-secondary,#57534e);cursor:pointer}.ds-summary__send:hover{color:var(--color-primary,#7c2d12);border-color:var(--color-border-strong,#d6cfc1)}.ds-summary__send:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}"
+    },
+    {
+      "name": "Confirm Dialog",
+      "kind": "custom",
+      "refersTo": "dialog-panel",
+      "description": "Centered strong-glass alert dialog with right-aligned ghost and destructive actions.",
+      "html": "<div class='ds-scrim'><div class='ds-dialog' role='alertdialog' aria-modal='true'><h2>Delete meal</h2><p>Delete \"Cremiger Süßkartoffeleintopf mit Zucchini, Spinat und gerösteten Mandelblättchen\"?</p><div class='ds-dialog__actions'><button class='ds-dialog__btn'>Cancel</button><button class='ds-dialog__btn ds-dialog__btn--primary'>Delete</button></div></div></div>",
+      "css": ".ds-scrim{display:flex;align-items:center;justify-content:center;min-height:320px;padding:16px;background:rgba(28,25,23,.65)}.ds-dialog{width:100%;max-width:420px;padding:24px;border-radius:var(--radius-lg,16px);background:var(--glass-bg-strong,rgba(255,250,244,.92));border:1px solid var(--glass-border,rgba(255,250,244,.6));box-shadow:0 8px 24px rgba(60,40,25,.1);font-family:var(--font-sans,system-ui,sans-serif)}.ds-dialog h2{margin:0 0 16px;font-family:var(--font-display,Spectral,Georgia,serif);font-size:1.375rem;font-weight:600;line-height:1.2;color:var(--color-text,#1c1917)}.ds-dialog p{margin:0 0 16px;font-size:1rem;line-height:1.5;color:var(--color-text-secondary,#57534e)}.ds-dialog__actions{display:flex;justify-content:flex-end;gap:8px}.ds-dialog__btn{padding:12px 20px;font:inherit;font-size:.875rem;font-weight:500;color:var(--color-text,#1c1917);background:transparent;border:1px solid var(--color-border-strong,#d6cfc1);border-radius:10px;cursor:pointer}.ds-dialog__btn--primary{background:var(--color-primary,#7c2d12);border-color:var(--color-primary,#7c2d12);color:var(--color-on-primary,#faf7f2)}.ds-dialog__btn--primary:hover{background:var(--color-primary-hover,#9a3b1c)}.ds-dialog__btn:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}"
+    },
+    {
+      "name": "Cooking View",
+      "kind": "custom",
+      "description": "Full recipe reader: clipped hero, display-size dish name, servings stepper, and a two-column ingredients/instructions body.",
+      "html": "<article class='ds-cook'><figure class='ds-cook__hero'><svg viewBox='0 0 24 24' width='48' height='48' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/><path d='M7 2v20'/><path d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'/></svg><div class='ds-cook__overlay'><button aria-label='Edit recipe'><svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2'><path d='M13 21h8'/><path d='M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'/></svg></button></div></figure><header class='ds-cook__header'><h1>Cremiger Süßkartoffeleintopf mit Zucchini, Spinat und gerösteten Mandelblättchen</h1><p class='ds-cook__meta'>19 ingredients <span aria-hidden='true'>·</span> Last planned Nov 28</p><div class='ds-cook__servings'><span class='ds-cook__serves'>Serves 4</span><span class='ds-stepper'><button aria-label='Decrease servings'>−</button><span class='ds-stepper__value'>4</span><button aria-label='Increase servings'>+</button></span></div></header><div class='ds-cook__body'><section class='ds-cook__section'><h2>Ingredients</h2><ul class='ds-ingredients'><li><span>1 Esslöffel Mehl*</span><span class='ds-ingredients__qty'>1</span></li><li><span>1 Stück Karotte</span><span class='ds-ingredients__qty'>1</span></li><li><span>1 Stück Süßkartoffel</span><span class='ds-ingredients__qty'>1</span></li></ul></section><section class='ds-cook__section'><h2>Instructions</h2><div class='ds-cook__prose'>Zwiebeln, Knoblauch und Ingwer fein hacken. Linsen über Nacht einweichen lassen.\n\nAlles 25 Minuten köcheln lassen und mit Petersilie servieren.</div></section></div></article>",
+      "css": ".ds-cook{max-width:768px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:var(--color-surface,#fff);border:1px solid var(--color-border,#e7e2d8);border-radius:var(--radius-lg,16px);font-family:var(--font-sans,system-ui,sans-serif)}.ds-cook__hero{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;margin:0;overflow:hidden;background:var(--color-primary-soft,#fdebe0);color:var(--color-primary,#7c2d12);opacity:.85}.ds-cook__overlay{position:absolute;top:8px;right:8px;display:flex;gap:4px;padding:4px;border-radius:9999px;background:var(--glass-bg-strong,rgba(255,250,244,.92));border:1px solid var(--glass-border,rgba(255,250,244,.6));opacity:0;transition:opacity 150ms ease}.ds-cook:hover .ds-cook__overlay,.ds-cook:focus-within .ds-cook__overlay{opacity:1}.ds-cook__overlay button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;border-radius:9999px;background:transparent;color:var(--color-text,#1c1917);cursor:pointer}.ds-cook__overlay button:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}.ds-cook__header{display:flex;flex-direction:column;gap:12px;padding:20px 24px 24px}.ds-cook__header h1{margin:0;font-family:var(--font-display,Spectral,Georgia,serif);font-size:2.25rem;font-weight:600;line-height:1.15;color:var(--color-text,#1c1917)}.ds-cook__meta{margin:0;font-size:.875rem;color:var(--color-text-secondary,#57534e)}.ds-cook__servings{display:flex;align-items:center;gap:12px;margin-top:12px}.ds-cook__serves{font-size:.875rem;color:var(--color-text-muted,#756d62)}.ds-stepper{display:inline-flex;align-items:center;overflow:hidden;border:1px solid var(--color-border,#e7e2d8);border-radius:9999px;background:var(--color-surface,#fff)}.ds-stepper button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;background:transparent;color:var(--color-text-secondary,#57534e);font-size:1.125rem;line-height:1;cursor:pointer}.ds-stepper button:hover{background:var(--color-surface-2,#f3efe6);color:var(--color-text,#1c1917)}.ds-stepper__value{display:flex;align-items:center;justify-content:center;min-width:40px;height:36px;padding:0 8px;border-left:1px solid var(--color-border-light,#f0ebe2);border-right:1px solid var(--color-border-light,#f0ebe2);font-size:1rem;font-weight:600;color:var(--color-primary,#7c2d12)}.ds-cook__body{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;padding:0 24px 24px}@media (min-width:768px){.ds-cook__body{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}}.ds-cook__section{min-width:0}.ds-cook__section h2{margin:0 0 16px;font-family:var(--font-display,Spectral,Georgia,serif);font-size:1.125rem;font-weight:600;line-height:1.2;color:var(--color-text,#1c1917)}.ds-ingredients{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.ds-ingredients li{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid var(--color-border-light,#f0ebe2);font-size:1rem;color:var(--color-text,#1c1917)}.ds-ingredients__qty{margin-left:auto;font-size:.875rem;font-style:italic;color:var(--color-text-secondary,#57534e)}.ds-cook__prose{white-space:pre-wrap;font-size:1rem;line-height:1.6;color:var(--color-text,#1c1917)}"
+    },
+    {
+      "name": "Image Picker",
+      "kind": "card",
+      "description": "Four dashed capture tiles with a URL row; hover and drag states turn the dashed frame into a solid sienna ring.",
+      "html": "<div class='ds-picker'><div class='ds-picker__tiles'><button class='ds-tile'><svg viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><path d='m17 8-5-5-5 5'/><path d='M12 3v12'/></svg><span>Upload</span></button><button class='ds-tile'><svg viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/><path d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/></svg><span>From URL</span></button><button class='ds-tile'><svg viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect width='8' height='4' x='8' y='2' rx='1'/><path d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/></svg><span>Paste</span></button><button class='ds-tile ds-tile--active'><svg viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><path d='m3 16 5-5 4 4 3-3 5 5'/></svg><span>Drag &amp; drop</span></button></div><div class='ds-picker__url'><input type='url' placeholder='https://example.com/photo.jpg'><button class='ds-picker__load'>Load</button></div></div>",
+      "css": ".ds-picker{display:flex;flex-direction:column;gap:8px;font-family:var(--font-sans,system-ui,sans-serif)}.ds-picker__tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media (max-width:639px){.ds-picker__tiles{grid-template-columns:1fr}}.ds-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;padding:16px;font:inherit;font-size:.875rem;color:var(--color-text-secondary,#57534e);background:var(--color-surface-2,#f3efe6);border:2px dashed var(--color-border,#e7e2d8);border-radius:var(--radius-lg,16px);cursor:pointer;transition:border-color 150ms ease,background 150ms ease,transform 150ms ease,box-shadow 150ms ease}.ds-tile:hover{border-color:var(--color-primary,#7c2d12);background:var(--color-primary-soft,#fdebe0);color:var(--color-primary,#7c2d12)}.ds-tile:active{transform:scale(.98)}.ds-tile--active{border-style:solid;border-color:var(--color-primary,#7c2d12);background:var(--color-primary-soft,#fdebe0);color:var(--color-primary,#7c2d12);box-shadow:inset 0 0 0 1px var(--color-primary,#7c2d12)}.ds-tile:focus-visible{outline:2px solid var(--color-primary,#7c2d12);outline-offset:2px}.ds-picker__url{display:flex;gap:8px;align-items:center}.ds-picker__url input{flex:1;min-width:0;padding:12px;font:inherit;font-size:1rem;color:var(--color-text,#1c1917);background:var(--color-surface,#fff);border:1px solid var(--color-border,#e7e2d8);border-radius:var(--radius-md,10px)}.ds-picker__url input:focus{outline:3px solid var(--color-primary-soft,#fdebe0);border-color:var(--color-primary,#7c2d12)}.ds-picker__load{flex-shrink:0;padding:12px 20px;font:inherit;font-size:.875rem;font-weight:500;color:var(--color-text,#1c1917);background:transparent;border:1px solid var(--color-border-strong,#d6cfc1);border-radius:var(--radius-md,10px);cursor:pointer}.ds-picker__load:hover{background:var(--color-surface-2,#f3efe6)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Editorial Kitchen",
+    "overview": "This is the existing style: a recipe book laid open on a kitchen counter, not a dashboard that happens to contain food. Warm paper carries the content, a single burnt-sienna ink marks what can be acted on, and Spectral sets the names of dishes and pages as if printed. The rest of the machinery — fields, labels, table-like summaries — stays in the system sans so it reads fast and never pretends to be a cookbook page.\n\nDensity is calm. Surfaces are wide and evenly spaced, cards hold one idea each, and the page hero states where you are before any control appears. The photograph sits behind the interface as a fixed ambient layer; glass panels keep text legible above it without hiding that the app lives over a real kitchen photograph. Food photography is content, always cropped to 16:9 and never used as decoration.\n\nMotion is short and subordinate: 200–250ms enters and exits, a 0.97 press scale, and a 1.02 focus scale on buttons. Reduced motion, reduced transparency, coarse pointers, low-power devices, and `prefers-contrast: more` each get a defined degradation tier rather than an all-or-nothing switch.",
+    "keyCharacteristics": [
+      "Warm paper and one burnt-sienna accent; no secondary brand hue.",
+      "Spectral display type over a neutral system sans.",
+      "Fixed botanical backdrop with misted-glass chrome; opaque surfaces for content.",
+      "Radius lock: 16 containers, 10 controls, 6 compact rows, full pills.",
+      "Flat at rest; depth arrives as hover lift, dialog elevation, or glass blur.",
+      "Symmetric light and dark themes built on warm brown, not gray."
+    ],
+    "rules": [
+      { "name": "The One Ink Rule", "body": "Burnt sienna is the only accent. Keep it under roughly 10% of a viewport: actions, selection, and one active nav pill. Success and error exist only to report state; never use them as decoration or category colors.", "section": "colors" },
+      { "name": "The Glass Has a Job Rule", "body": "Glass belongs to fixed chrome and canvas-level panels over the ambient photograph: app bar, page heroes, planner calendar and plan panels, footer, confirm dialog. Data and content sit on opaque Warm Paper, surface, or raised-surface cards. Never place body text directly on the photograph.", "section": "colors" },
+      { "name": "The Warm Dark Rule", "body": "Dark mode is dark brown (#1c1714), not gray or blue-black; surfaces step up to #2a201b and #362a23, and the accent lightens to apricot. Shadows in dark become black-based.", "section": "colors" },
+      { "name": "The Two-Voice Rule", "body": "Spectral names content; the system sans runs the machinery. Never set a button, input, chip, nav link, or caption in the serif. Never set a recipe title in the sans.", "section": "typography" },
+      { "name": "The Paper First Rule", "body": "Leave the ambient photograph visible only around the shell: a 16px body inset and the gaps between glass panels. Content never competes with the image for legibility.", "section": "layout" },
+      { "name": "The Flat-By-Default Rule", "body": "Opaque surfaces are flat at rest. Shadow and lift appear only as a response to state — hover, open menu, dialog. Depth otherwise comes from the glass layer and the photograph beneath it.", "section": "elevation" },
+      { "name": "The Radius Lock Rule", "body": "A new container gets 16px, a new control 10px, a pill 9999px. Do not introduce intermediate radii for one component.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do keep burnt sienna for actions, selection, and one active nav item; target under 10% of any viewport.",
+      "Do put text and data on opaque surfaces, and reserve glass for chrome and canvas panels over the photograph.",
+      "Do use the two voices: Spectral for dish/page/section names, system sans for every control and caption.",
+      "Do hold the radius lock: 16 containers, 10 controls, 6 compact rows, full pills.",
+      "Do crop food imagery to 16:9 inside a reserved frame; use the 148px empty hero band when there is no photo.",
+      "Do keep light and dark symmetric with Warm Paper/Cocoa Paper and apricot accent, including the warm-brown shadows.",
+      "Do honor the degradation tiers: reduced motion, reduced transparency, coarse pointers, low power, higher contrast.",
+      "Do keep card footers and chips bottom-aligned across a row, and clamp long dish names to three lines with the full name in the title attribute.",
+      "Do make every dialog keyboard-reachable: focus trap, Escape, visible focus ring, and a named close control."
+    ],
+    "donts": [
+      "Don't add a second accent hue, category colors, or decorative use of success/error.",
+      "Don't set buttons, inputs, nav links, or body copy in Spectral.",
+      "Don't use pure black surfaces or cool grays in dark mode; stay on the cocoa ramp.",
+      "Don't place body text directly on the ambient photograph or let media escape its 16:9 frame.",
+      "Don't use square corners or 1px-border-only separation where glass is the intended layer.",
+      "Don't animate longer than 250ms, lift more than 2px, or scale more than 1.02 outside the press state.",
+      "Don't nest interactive elements inside the meal card's cover link; use a stretched link plus overlay buttons.",
+      "Don't invent new spacing values outside the 4px scale or new radii between 6/10/16/full."
+    ]
+  }
+}
