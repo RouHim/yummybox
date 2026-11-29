@@ -459,21 +459,21 @@ import { focusTrap } from '$lib/focusTrap';
 								</div>
 							</div>
 							<div class="meal-card__body">
-								<div class="meal-card__header">
-									<h2 class="meal-card__name">{meal.name}</h2>
+								<h2 class="meal-card__name" title={meal.name}>{meal.name}</h2>
+								<p class="meal-card__ingredients">{ingredientPreview(meal)}</p>
+								<div class="meal-card__meta">
 									<span class="meal-card__chip">
 										{meal.ingredients.length === 1
 											? t('ingredientCountOne')
 											: t('ingredientCount', { count: String(meal.ingredients.length) })}
 									</span>
+									{#if meal.last_planned_at}
+										<span class="meal-card__planned">
+											<Icon name="calendar" size={14} />
+											{t('lastPlanned', { date: formatDate(meal.last_planned_at, { month: 'short', day: 'numeric' }) })}
+										</span>
+									{/if}
 								</div>
-								<p class="meal-card__ingredients">{ingredientPreview(meal)}</p>
-								{#if meal.last_planned_at}
-									<p class="meal-card__meta">
-										<Icon name="calendar" size={14} />
-										{t('lastPlanned', { date: formatDate(meal.last_planned_at, { month: 'short', day: 'numeric' }) })}
-									</p>
-								{/if}
 							</div>
 							<a
 								class="meal-card__cover"
@@ -888,6 +888,13 @@ import { focusTrap } from '$lib/focusTrap';
 		display: flex;
 		align-items: center;
 		gap: var(--space-1);
+	}
+	/* When the search takes the first row, the actions keep the toolbar's
+	   right edge instead of starting a new left-aligned row. */
+	@media (max-width: 767px) {
+		.toolbar-actions {
+			margin-left: auto;
+		}
 	}
 
 	.menu-container {

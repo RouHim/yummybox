@@ -78,7 +78,7 @@
 									{/if}
 								</div>
 								<div class="meal-card__body">
-									<h2 class="meal-card__name">{meal.name}</h2>
+									<h2 class="meal-card__name" title={meal.name}>{meal.name}</h2>
 								</div>
 								<a
 									class="meal-card__cover"

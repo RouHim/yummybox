@@ -200,6 +200,7 @@
 							oninput={(e) => { ing.quantity = (e.target as HTMLInputElement).value || null; }}
 							placeholder={t('fieldIngredientQuantity')}
 							maxlength={50}
+							aria-label="{t('fieldIngredientQuantity')} {i + 1}"
 							class="ingredient-row__quantity"
 						/>
 						<button type="button" class="btn btn--ghost btn--icon"

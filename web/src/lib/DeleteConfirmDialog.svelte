@@ -81,6 +81,7 @@ import { focusTrap } from '$lib/focusTrap';
 	}
 	.confirm-dialog__title {
 		margin: 0;
+		font-family: var(--font-display);
 		font-size: var(--text-xl);
 		font-weight: var(--weight-semibold);
 		color: var(--color-text);

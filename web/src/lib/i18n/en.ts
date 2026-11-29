@@ -52,7 +52,7 @@ export const en: Record<TranslationKey, string> = {
 	plannerToday: 'Today',
 	plannerWeek: 'Week {week}',
 	plannerWeekAria: 'Week {week}: {range}',
-	plannerEmptyState: 'No plan yet. Generate one above.',
+	plannerEmptyState: 'No plan yet for this week.',
 	plannerClose: 'Close',
 	plannerHasPlan: 'Has plan',
 	plannerLoading: 'Loading...',

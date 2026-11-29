@@ -54,14 +54,28 @@ import { focusTrap } from '$lib/focusTrap';
 		}
 	});
 
-	// Mobile: collapse calendar and scroll to plan when a week is selected
+	// Mobile: collapse calendar when a week is selected. Only a week the
+	// visitor picked herself scrolls the plan into view: the arrival
+	// selection from `?focus=current` keeps the page at the top, so the
+	// heading is not half hidden under the sticky app bar.
+	let scrollToPlan = $state(false);
+
 	$effect(() => {
 		if (planner.selectedWeek !== null && window.innerWidth < 768) {
 			calendarCollapsed = true;
-			requestAnimationFrame(() => {
-				document.querySelector('.planner-detail')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-			});
 		}
+	});
+
+	// Scroll only once the selected plan is rendered: before the fetch
+	// settles the page is barely taller than the viewport, so an early
+	// scrollIntoView would stop short.
+	$effect(() => {
+		if (!scrollToPlan || planner.loading || planner.selectedWeek === null) return;
+		if (window.innerWidth >= 768) return;
+		scrollToPlan = false;
+		requestAnimationFrame(() => {
+			document.querySelector('.planner-detail')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+		});
 	});
 
 	async function onGenerate() {
@@ -103,6 +117,7 @@ import { focusTrap } from '$lib/focusTrap';
 	const weekdayDates = Array.from({ length: 7 }, (_, i) => new Date(2026, 0, 5 + i));
 
 	function onWeekClick(week: { year: number; week: number }) {
+		if (window.innerWidth < 768) scrollToPlan = true;
 		planner.selectWeek(week.year, week.week);
 	}
 
@@ -252,7 +267,7 @@ import { focusTrap } from '$lib/focusTrap';
 													{/if}
 												</div>
 												<div class="plan-meal-card__body">
-													<h3 class="plan-meal-card__name">{meal.name}</h3>
+													<h3 class="plan-meal-card__name" title={meal.name}>{meal.name}</h3>
 													<span class="meal-card__chip">
 														{meal.ingredients.length === 1
 															? t('ingredientCountOne')
@@ -386,6 +401,7 @@ import { focusTrap } from '$lib/focusTrap';
 					class="meal-picker__search"
 					bind:value={pickerSearch}
 					placeholder={t('searchPlaceholder')}
+					aria-label={t('searchAriaLabel')}
 					oninput={(e) => searchMeals((e.target as HTMLInputElement).value)}
 				/>
 				<ul class="meal-picker__results">
@@ -538,11 +554,22 @@ import { focusTrap } from '$lib/focusTrap';
 		gap: var(--space-1);
 	}
 
+	/* The detail header names the selected week on desktop; the caption under
+	   the grid would repeat it a few hundred pixels away. Keep the caption for
+	   the expanded mobile calendar, where the detail sits far below. */
+	@media (min-width: 768px) {
+		.planner-weeks__info {
+			display: none;
+		}
+	}
+
 	/* ---- Plan detail area ---- */
 	.planner-detail {
 		min-height: 300px;
 		display: flex;
 		flex-direction: column;
+		/* Programmatic scroll must clear the sticky app bar. */
+		scroll-margin-top: calc(var(--app-bar-h) + var(--space-4));
 	}
 
 	/* ---- Empty state (no week selected) ---- */
@@ -619,6 +646,9 @@ import { focusTrap } from '$lib/focusTrap';
 		background: var(--color-surface);
 		border-color: var(--color-border);
 	}
+	.week-cell--has-plan {
+		background: var(--color-surface);
+	}
 	.week-cell--current {
 		background: var(--color-surface);
 		border-color: var(--color-primary-soft);
@@ -626,9 +656,6 @@ import { focusTrap } from '$lib/focusTrap';
 	.week-cell--active {
 		background: var(--color-primary-soft);
 		border-color: var(--color-primary);
-	}
-	.week-cell--has-plan {
-		background: var(--color-surface);
 	}
 	.week-cell--past {
 		opacity: 0.45;
@@ -729,7 +756,9 @@ import { focusTrap } from '$lib/focusTrap';
 		transform: translateY(-2px);
 	}
 	.plan-meal-card__link {
-		display: block;
+		display: flex;
+		flex-direction: column;
+		height: 100%;
 		text-decoration: none;
 		color: inherit;
 	}
@@ -756,16 +785,29 @@ import { focusTrap } from '$lib/focusTrap';
 	.plan-meal-card__body {
 		padding: var(--space-2) var(--space-3);
 		display: flex;
+		flex: 1;
 		flex-direction: column;
 		align-items: flex-start;
 		gap: var(--space-1);
 	}
+	.plan-meal-card__body .meal-card__chip {
+		margin-top: auto;
+	}
 	.plan-meal-card__name {
 		margin: 0;
+		max-width: 100%;
 		font-family: var(--font-display);
 		font-size: var(--text-base);
 		font-weight: var(--weight-semibold);
 		line-height: 1.3;
+		overflow-wrap: break-word;
+		/* Match the meal cards: the first three lines identify the meal, the
+		   full name stays in the `title` attribute and the cover link name. */
+		display: -webkit-box;
+		-webkit-line-clamp: 3;
+		line-clamp: 3;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
 	}
 	.plan-meal-card__remove {
 		position: absolute;
@@ -952,7 +994,12 @@ import { focusTrap } from '$lib/focusTrap';
 		justify-content: space-between;
 		align-items: center;
 	}
-	.meal-picker__header h3 { margin: 0; }
+	.meal-picker__header h3 {
+		margin: 0;
+		font-family: var(--font-display);
+		font-size: var(--text-xl);
+		font-weight: var(--weight-semibold);
+	}
 	.meal-picker__search {
 		width: 100%;
 	}
@@ -1079,6 +1126,18 @@ import { focusTrap } from '$lib/focusTrap';
 			flex: 1;
 			font-size: var(--text-lg);
 			white-space: nowrap;
+		}
+		/* Under 400px the month label no longer fits beside three 44px
+		   controls; tighten the row instead of letting the text run into
+		   the next button. */
+		@media (max-width: 399px) {
+			.cal-nav {
+				gap: var(--space-1);
+				padding-inline: var(--space-2);
+			}
+			.cal-nav__label {
+				font-size: var(--text-base);
+			}
 		}
 		.plan-meal-grid {
 			grid-template-columns: repeat(2, 1fr);
