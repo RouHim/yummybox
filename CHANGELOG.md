@@ -1,3 +1,10 @@
+## [1.26.15](https://github.com/RouHim/yummybox/compare/v1.26.14...v1.26.15) (2026-11-29)
+
+
+### Bug Fixes
+
+* **ui:** steady recipe card grids and planner states ([d9da599](https://github.com/RouHim/yummybox/commit/d9da599a343bf6b4de8bf56445793dde046e7f29))
+
 ## [1.26.14](https://github.com/RouHim/yummybox/compare/v1.26.13...v1.26.14) (2026-11-29)
 
 ## [1.26.13](https://github.com/RouHim/yummybox/compare/v1.26.12...v1.26.13) (2026-11-28)
