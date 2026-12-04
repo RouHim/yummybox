@@ -1,3 +1,5 @@
+## [1.26.24](https://github.com/RouHim/yummybox/compare/v1.26.23...v1.26.24) (2026-12-04)
+
 ## [1.26.23](https://github.com/RouHim/yummybox/compare/v1.26.22...v1.26.23) (2026-12-03)
 
 ## [1.26.22](https://github.com/RouHim/yummybox/compare/v1.26.21...v1.26.22) (2026-12-03)
